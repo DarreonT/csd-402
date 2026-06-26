@@ -1,0 +1,53 @@
+/**
+ * Name: Darreon Tolen
+ * Course: CSD402
+ * Module 3 Assignment
+ */
+
+public class NumberPyramid {
+
+    public static void main(String[] args) throws InterruptedException {
+
+        // Display hacker-style intro
+        hackerIntro();
+
+        // Small pause before the assignment starts
+        Thread.sleep(1000);
+        System.out.println();
+
+        // Print the pyramid
+        for (int row = 0; row <= 6; row++) {
+
+            // Print leading spaces
+            for (int space = 0; space < 6 - row; space++) {
+                System.out.print("  ");
+            }
+
+            // Print ascending powers of 2
+            for (int i = 0; i <= row; i++) {
+                System.out.print((int) Math.pow(2, i) + " ");
+            }
+
+            // Print descending powers of 2
+            for (int i = row - 1; i >= 0; i--) {
+                System.out.print((int) Math.pow(2, i) + " ");
+            }
+
+            // Print @ at the end of each line
+            System.out.println("@");
+        }
+    }
+
+    // Hacker-style typing effect
+    public static void hackerIntro() throws InterruptedException {
+
+        String text = ">>> Darreon Tolen | CSD402 | Module 3 Assignment <<<";
+
+        for (char c : text.toCharArray()) {
+            System.out.print(c);
+            Thread.sleep(50);   // Lower = faster typing
+        }
+
+        System.out.println();
+    }
+}
