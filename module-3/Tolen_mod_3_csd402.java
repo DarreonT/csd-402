@@ -4,7 +4,7 @@
  * Module 3 Assignment
  */
 
-public class NumberPyramid {
+public class Tolen_mod_3_csd402 {
 
     public static void main(String[] args) throws InterruptedException {
 
